@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">轻拨</string>
+    <string name="gesture">上拨一格，再拨回</string>
+    <string name="description">暂停或继续播放，中键保留原车静音功能。</string>
+    <string name="interval">回拨间隔   %1$d ms</string>
+    <string name="interval_description">回拨间隔 %1$d 毫秒</string>
+    <string name="interval_hint">滑动刻度自动保存 · 100–1000 ms · 每格 10 ms</string>
+    <string name="interval_locked">间隔已锁定，关闭轻拨后可调节</string>
+    <string name="running">●  运行中</string>
+    <string name="disconnected">○  服务未连接</string>
+    <string name="off">○  未开启</string>
+    <string name="turn_off">关闭轻拨</string>
+    <string name="turn_on">开启轻拨</string>
+    <string name="running_detail">后台运行中，关闭后也会取消自启。</string>
+    <string name="retry_detail">如果未连接，请关闭后重新开启。</string>
+    <string name="off_detail">开启后在后台运行，并尝试随车机启动。</string>
+    <string name="channel">手势服务</string>
+    <string name="notification_title">轻拨已开启</string>
+    <string name="notification_text">上拨一格再拨回，暂停或继续播放</string>
+    <string name="startup_error">系统限制启动，请回到轻拨重试</string>
+    <string name="volume_error">车机不允许监听音量变化</string>
+    <string name="media_error">系统拒绝了播放控制</string>
+</resources>

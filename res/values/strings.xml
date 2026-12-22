@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Qingbo</string>
+    <string name="gesture">One notch up, then back</string>
+    <string name="description">Pause or resume playback. The mute button still works.</string>
+    <string name="interval">Return interval   %1$d ms</string>
+    <string name="interval_description">Return interval, %1$d milliseconds</string>
+    <string name="interval_hint">Slide to adjust · 100–1000 ms in 10 ms steps · Auto-saved</string>
+    <string name="interval_locked">Turn off Qingbo to adjust the interval</string>
+    <string name="running">●  Running</string>
+    <string name="disconnected">○  Disconnected</string>
+    <string name="off">○  Off</string>
+    <string name="turn_off">Turn off Qingbo</string>
+    <string name="turn_on">Turn on Qingbo</string>
+    <string name="running_detail">Turning off Qingbo also disables automatic startup.</string>
+    <string name="retry_detail">Turn Qingbo off and back on to reconnect.</string>
+    <string name="off_detail">Runs in the background and tries to start at boot.</string>
+    <string name="channel">Volume gesture</string>
+    <string name="notification_title">Qingbo is running</string>
+    <string name="notification_text">Turn the volume up one notch and back to pause or resume.</string>
+    <string name="startup_error">Startup blocked. Open Qingbo and try again.</string>
+    <string name="volume_error">This device blocks volume change notifications.</string>
+    <string name="media_error">The system blocked playback control.</string>
+</resources>
